@@ -6,6 +6,6 @@ describe("GET /", () => {
     const res = await request(app).get("/");
 
     expect(res.statusCode).toBe(200);
-    expect(res.text).toBe("Hello from my api, It's got a new version");
+    expect(res.text).toBe("Hello from my api!");
   });
 });

@@ -7,7 +7,7 @@ replicaCount: 1
 
 # This sets the container image more information can be found here: https://kubernetes.io/docs/concepts/containers/images/
 image:
-  repository: ghcr.io/andrespzgz/k8s
+  repository: ghcr.io/andrespzgz/k8s/myapp
   pullPolicy: Always
 
   tag: "v1.0.0"

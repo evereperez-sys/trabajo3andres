@@ -34,3 +34,15 @@ jobs:
         run: |
           docker build -t ghcr.io/${{ env.REPO_LC }}/myapp:${{ env.VERSION }} .
           docker push ghcr.io/${{ env.REPO_LC }}/myapp:${{ env.VERSION }}
+
+      - name: Update Helm values
+        run: |
+          sed -i "s/tag:.*/tag: \"${{ env.VERSION }}\"/" microservicio-chart/values.yaml
+      
+      - name: Commit updated Helm values
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "actions@github.com"
+          git add microservicio-chart/values.yaml
+          git commit -m "Update image tag to ${{ env.VERSION }}" || echo "No changes to commit"
+          git push

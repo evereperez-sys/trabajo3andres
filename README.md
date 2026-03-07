@@ -61,7 +61,7 @@ Ejecutar localmente:
 
 ```bash
 npm install
-node app.js
+node server.js
 ```
 
 ---

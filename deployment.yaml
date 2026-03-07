@@ -13,7 +13,9 @@ spec:
       labels:
         app: microservicio
     spec:
+      magePullSecrets:
+        - name: ghcr-secret
       containers:
         - name: microservicio
-          image: myapp:v1
+          image: ghcr.io/andrespzgz/k8s:v1.0.0
           imagePullPolicy: Never

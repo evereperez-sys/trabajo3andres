@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: microservicio
+  namespace: myapp
 spec:
   replicas: 1
   selector:
@@ -14,5 +15,5 @@ spec:
     spec:
       containers:
         - name: microservicio
-          image: myapp
+          image: myapp:v1
           imagePullPolicy: Never

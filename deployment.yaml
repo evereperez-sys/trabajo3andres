@@ -17,5 +17,5 @@ spec:
         - name: ghcr-secret
       containers:
         - name: microservicio
-          image: ghcr.io/andrespzgz/k8s:v1.0.0
+          image: ghcr.io/andrespzgz/k8s/myapp:v1.0.0
           imagePullPolicy: Never
